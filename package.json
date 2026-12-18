@@ -1,0 +1,17 @@
+{
+  "name": "4fuu-gkd-subscription-builder",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@gkd-kit/selector": "0.6.1",
+    "json5": "2.2.3"
+  }
+}

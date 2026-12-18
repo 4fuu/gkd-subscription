@@ -1,0 +1,52 @@
+{
+  "subscription": {
+    "id": 10472,
+    "name": "4fuu 的 GKD 整合订阅",
+    "author": "4fuu",
+    "checkUpdateUrl": "./gkd.version.json5",
+    "supportUri": "https://github.com/4fuu/gkd-subscription/issues"
+  },
+  "sources": [
+    {
+      "key": "legacy-oklazeno",
+      "label": "旧版基线（oklazeno 整合订阅）",
+      "repo": "oklazeno/gkd-subscription",
+      "ref": "main",
+      "path": "gkd.json5",
+      "url": "https://raw.githubusercontent.com/oklazeno/gkd-subscription/main/gkd.json5",
+      "commitDate": "1970-01-01T00:00:00Z"
+    },
+    {
+      "key": "lin-arm",
+      "label": "Lin-arm/GKD_subscription",
+      "repo": "Lin-arm/GKD_subscription",
+      "ref": "main",
+      "path": "dist/gkd.json5",
+      "url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/main/dist/gkd.json5"
+    },
+    {
+      "key": "ganlinte",
+      "label": "ganlinte/GKD-subscription",
+      "repo": "ganlinte/GKD-subscription",
+      "ref": "main",
+      "path": "dist/ganlin_gkd.json5",
+      "url": "https://raw.githubusercontent.com/ganlinte/GKD-subscription/main/dist/ganlin_gkd.json5"
+    },
+    {
+      "key": "mengnianxiaoyao",
+      "label": "MengNianxiaoyao/gkd-subscription",
+      "repo": "MengNianxiaoyao/gkd-subscription",
+      "ref": "main",
+      "path": "dist/gkd.json5",
+      "url": "https://raw.githubusercontent.com/MengNianxiaoyao/gkd-subscription/main/dist/gkd.json5"
+    },
+    {
+      "key": "aoguai",
+      "label": "aoguai/subscription",
+      "repo": "aoguai/subscription",
+      "ref": "custom",
+      "path": "dist/aoguai_gkd.json5",
+      "url": "https://raw.githubusercontent.com/aoguai/subscription/custom/dist/aoguai_gkd.json5"
+    }
+  ]
+}
